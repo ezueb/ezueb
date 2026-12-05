@@ -1,4 +1,4 @@
-<img src="banner.png" width="100%" alt="D’Adrean Calderon. Software engineer at Esvo Technologies, computer science at UT Dallas. Behind the name, a Conway’s Game of Life grid with one glider.">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="banner.png"><img src="banner.gif" width="100%" alt="D’Adrean Calderon. Software engineer at Esvo Technologies, computer science at UT Dallas. Behind the name, a Conway’s Game of Life grid with spaceships flying across."></picture>
 
 I study computer science at UT Dallas and like building things people actually use. Right now I’m a software engineer at **[Esvo Technologies](https://esvotech.com)**, building the tools our team runs on and meeting the Dallas businesses we build for.
 
