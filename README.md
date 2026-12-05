@@ -9,7 +9,7 @@ I study computer science at UT Dallas and like building things people actually u
 - **[EPICS Super App](https://github.com/ezueb/esa)** · sorts 100+ UT Dallas students into project teams each semester with an OR-Tools solver. It used to be a spreadsheet.
 - **NestEye.ai** · designed and demoed an iPhone and Android app for an AI startup that watches over poultry flocks, and led the five UT Dallas interns.
 - **[UTD GeoGuesser](https://github.com/ezueb/utd-geoguesser)** · a guessing game about the UT Dallas campus, used by 20 incoming freshmen to learn their way around. I built the backend: sign-in, saving scores and the leaderboard.
-- **[Body scan](https://github.com/ezueb/body-scan)** · takes your measurements from an iPhone LiDAR scan by slicing the 3D scan and reading each slice like a tape measure.
+- **[Twinfit](https://github.com/ezueb/twinfit)** · scan your body with your phone, get a 3D model of you, and see how clothes will fit your real shape. Built so far: measurements from an iPhone LiDAR scan and a fit check against clothes you own.
 
 ### What I work with
 
@@ -17,4 +17,4 @@ Python · TypeScript · React and Next.js · Node.js · PostgreSQL (Supabase) ·
 
 ### Say hi
 
-[LinkedIn](https://www.linkedin.com/in/dadrean) · [dadrean11@gmail.com](mailto:dadrean11@gmail.com) · [Resume (PDF)](DAdrean_Calderon_Resume.pdf)
+[My site](https://ezueb.github.io) · [LinkedIn](https://www.linkedin.com/in/dadrean) · [dadrean11@gmail.com](mailto:dadrean11@gmail.com) · [Resume (PDF)](DAdrean_Calderon_Resume.pdf)
