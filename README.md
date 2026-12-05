@@ -8,6 +8,8 @@ I study computer science at UT Dallas and like building things people actually u
 - **[Paper Trail](https://github.com/aydanGHusby/HackUTD_2026_The_Boblins)** · finds commercial loans that don’t add up. Two AI agents argue each case and a person makes the call. Honorable mention, Goldman Sachs challenge, HackUTD 2026. I led our team of four.
 - **[EPICS Super App](https://github.com/ezueb/esa)** · sorts 100+ UT Dallas students into project teams each semester with an OR-Tools solver. It used to be a spreadsheet.
 - **NestEye.ai** · designed and demoed an iPhone and Android app for an AI startup that watches over poultry flocks, and led the five UT Dallas interns.
+- **[UTD GeoGuesser](https://github.com/ezueb/utd-geoguesser)** · a guessing game about the UT Dallas campus, used by 20 incoming freshmen to learn their way around. I built the backend and game logic: sign-in, scoring and the leaderboard.
+- **[Body scan](https://github.com/ezueb/body-scan)** · takes your measurements from an iPhone LiDAR scan by slicing the 3D scan and reading each slice like a tape measure.
 
 ### What I work with
 
