@@ -1,15 +1,15 @@
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="banner.png"><img src="banner.gif" width="100%" alt="D’Adrean Calderon. Software engineer at Esvo Technologies, computer science at UT Dallas. Behind the name, a Conway’s Game of Life grid with spaceships flying across."></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="banner.png"><img src="banner.gif" width="100%" alt="D’Adrean Calderon. Co-founder of Esvo Technologies, computer science at UT Dallas. Behind the name, a Conway’s Game of Life grid with spaceships flying across."></picture>
 
-I study computer science at UT Dallas and like building things people actually use. Right now I’m a software engineer at **[Esvo Technologies](https://esvotech.com)**, building the tools our team runs on and meeting the Dallas businesses we build for.
+I co-founded **[Esvo Technologies](https://esvotech.com)**, where we build custom software for businesses around Dallas. I write a lot of the code and also go out and meet the businesses we build for. I’m studying computer science at UT Dallas.
 
 ### What I’ve built
 
-- **Esvo’s internal CRM** · features for a CRM that tracks 7,000+ businesses, plus a weekly pipeline that turns city permit data into leads (about 3,000 in its first run). Code first, AI only for what code misses. *Private, company code.*
-- **[Paper Trail](https://github.com/aydanGHusby/HackUTD_2026_The_Boblins)** · finds commercial loans that don’t add up. Two AI agents argue each case and a person makes the call. Honorable mention, Goldman Sachs challenge, HackUTD 2026. I led our team of four.
-- **[EPICS Super App](https://github.com/ezueb/esa)** · sorts 100+ UT Dallas students into project teams each semester with an OR-Tools solver. It used to be a spreadsheet.
-- **NestEye.ai** · designed and demoed an iPhone and Android app for an AI startup that watches over poultry flocks, and led the five UT Dallas interns.
-- **[UTD GeoGuesser](https://github.com/ezueb/utd-geoguesser)** · a guessing game about the UT Dallas campus, used by 20 incoming freshmen to learn their way around. I built the backend: sign-in, saving scores and the leaderboard.
-- **[Twinfit](https://github.com/ezueb/twinfit)** · scan your body with your phone, get a 3D model of you, and see how clothes will fit your real shape. Built so far: measurements from an iPhone LiDAR scan and a fit check against clothes you own.
+- **Esvo’s CRM and lead tools** · our CRM tracks 7,000+ businesses. I also wrote a weekly job that pulls new businesses out of city permit data (about 3,000 leads on its first run), using plain code first and AI only where code can’t do it. *Company code, so it’s private.*
+- **[Paper Trail](https://github.com/aydanGHusby/HackUTD_2026_The_Boblins)** · flags commercial loans that look off. Two AI agents argue over each one, then a person decides. Honorable mention in the Goldman Sachs challenge at HackUTD 2026. I led our team of four.
+- **[EPICS Super App](https://github.com/ezueb/esa)** · puts 100+ UT Dallas students into project teams every semester using an OR-Tools solver. Before this it was done in a spreadsheet. I built the team workbench.
+- **NestEye.ai** · designed and demoed a phone app for an AI startup that monitors poultry flocks, and led the five UT Dallas interns.
+- **[UTD GeoGuesser](https://github.com/ezueb/utd-geoguesser)** · a guessing game for the UT Dallas campus that 20 incoming freshmen used to learn their way around. I built the backend (accounts, saved scores, the leaderboard) and later redesigned the game screen.
+- **[Twinfit](https://github.com/ezueb/twinfit)** · scan yourself with your phone and see how clothes will actually fit your body. So far it measures you from an iPhone LiDAR scan and checks new clothes against ones you already own.
 
 ### What I work with
 
