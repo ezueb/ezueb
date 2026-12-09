@@ -16,7 +16,10 @@ How we work: it starts with a call to learn the business, then a written plan wi
 
 ### What I’ve built
 
-- **Esvo’s CRM and lead tools** · our CRM tracks 7,000+ businesses. I also wrote a weekly job that pulls new businesses out of city permit data (about 3,000 leads on its first run), using plain code first and AI only where code can’t do it. *Company code, so it’s private.*
+- **Esvo’s CRM and lead pipeline** · the internal tools our team uses to find businesses that need software and keep track of every one we talk to. *Company code, so it’s private.*
+  - **The CRM** · tracks 7,000+ businesses around Dallas in one place, so we always know who we’ve reached and where things stand.
+  - **Permit lead finder** · a weekly job I wrote that reads city permit data and pulls out businesses that are new or growing, before anyone else gets to them. Its first run turned up about 3,000 leads.
+  - **Code first, AI second** · the job does everything it can with plain code and calls AI only for the messy parts code can’t handle, which keeps it cheap, fast, and predictable.
 - **[Paper Trail](https://github.com/aydanGHusby/HackUTD_2026_The_Boblins)** · flags commercial loans that look off. Two AI agents argue over each one, then a person decides. Honorable mention in the Goldman Sachs challenge at HackUTD 2026. I led our team of four.
 - **[EPICS Super App](https://github.com/ezueb/esa)** · puts 100+ UT Dallas students into project teams every semester using an OR-Tools solver. Before this it was done in a spreadsheet. I built the team workbench.
 - **NestEye.ai** · designed and demoed a phone app for an AI startup that monitors poultry flocks, and led the five UT Dallas interns.
