@@ -2,6 +2,18 @@
 
 I co-founded **[Esvo Technologies](https://esvotech.com)**, where we build custom software for businesses around Dallas. I write a lot of the code and also go out and meet the businesses we build for. I’m studying computer science at UT Dallas.
 
+### At Esvo
+
+We make the software a business actually runs on, built around how that business already works instead of forcing it into an off-the-shelf tool:
+
+- **Customer systems** · customers, jobs, and conversations in one place
+- **Point of sale and ordering** · checkout, inventory, and orders
+- **Automations and AI agents** · they handle the busywork, and a person approves anything important
+- **Connected tools and dashboards** · accounting, CRM, and spreadsheets kept in sync, with the key numbers on one screen
+- **Websites and online booking**
+
+How we work: it starts with a call to learn the business, then a written plan with a timeline and a price. We ship working software every week while the client gives feedback, then host, monitor, and keep improving it for one monthly price. Clients own the code they pay for, their data stays theirs, and we never use it to train AI.
+
 ### What I’ve built
 
 - **Esvo’s CRM and lead tools** · our CRM tracks 7,000+ businesses. I also wrote a weekly job that pulls new businesses out of city permit data (about 3,000 leads on its first run), using plain code first and AI only where code can’t do it. *Company code, so it’s private.*
@@ -17,4 +29,4 @@ Python · TypeScript · React and Next.js · Node.js · PostgreSQL (Supabase) ·
 
 ### Say hi
 
-[My site](https://ezueb.github.io) · [LinkedIn](https://www.linkedin.com/in/dadrean) · [dadrean11@gmail.com](mailto:dadrean11@gmail.com) · [Resume (PDF)](DAdrean_Calderon_Resume.pdf)
+[My site](https://ezueb.github.io) · [LinkedIn](https://www.linkedin.com/in/dadrean) · [dadrean11@gmail.com](mailto:dadrean11@gmail.com)
